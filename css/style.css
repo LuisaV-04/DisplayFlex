@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+nav{
+    background-color: rgb(8, 8, 55);
+    color: aliceblue;
+    display:flex; /* deixa os itens de coluna para linha */
+    justify-content: space-between; /* alinha os elementos, um em cada canto */
+    font-size: 1.3rem;
+    padding: 30px;
+    align-items: center; /* alinha os elementos na vertical */
+    list-style: none; /* tira as bolinhas da lista */
+}
+
+.imgLogo {
+    display: flex;
+    gap: 15px;
+    font-size: 1.3rem;
+}
+
+.imgLogo img{
+    width: 40px;
+}
+
+.links {
+    background-color:rgb(8, 8, 55);
+    display: flex;  /* deixa os itens da coluna para a linha */
+    justify-content: space-between;
+    font-size: 1.3rem;
+    padding: 30px;
+    gap: 30px; /* espaço entre itens */
+    list-style: none;
+    font-weight: 600;
+}
+
+.btn{
+    display:flex;
+    gap: 30px;
+}
+
+.btn button{
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    background-color: transparent;
+}
+
+.login{
+    display: flex;
+    color: rgb(232, 145, 83);
+    
+}
+
+.sign{
+    background-color:  rgb(232, 145, 83) !important;
+    color: rgb(8, 8, 55);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+section{
+    background-color: rgb(8, 8, 55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px;
+    color: aliceblue;
+}
+
+.texto{
+    padding: 4rem;
+    font-size: 20px;
+}
+
+.texto_title{
+    color: rgb(232, 145, 83);
+    font-size: 5rem;
+}
+
+.texto_parag{
+    color:aliceblue;
+}
+
+.imagem img {
+    width: 40vw;
+}
+
